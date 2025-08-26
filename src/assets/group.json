@@ -1,0 +1,1373 @@
+{
+  "BTC": {
+    "name": "Bitcoin",
+    "pairs": [
+      {
+        "key": "ETH",
+        "name": "Ethereum",
+        "label": "Ethereum (ETH)",
+        "img": "/media/37746238/eth.png"
+      },
+      {
+        "key": "LTC",
+        "name": "Litecoin",
+        "label": "Litecoin (LTC)",
+        "img": "/media/37746243/ltc.png"
+      },
+      {
+        "key": "BNB",
+        "name": "Binance Coin",
+        "label": "Binance Coin (BNB)",
+        "img": "/media/40485170/bnb.png"
+      },
+      { "key": "NEO", "name": "NEO", "label": "NEO (NEO)", "img": "/media/37746892/neo.png" },
+      { "key": "GAS", "name": "Gas", "label": "Gas (GAS)", "img": "/media/37747638/gas.png" },
+      {
+        "key": "LRC",
+        "name": "Loopring",
+        "label": "Loopring (LRC)",
+        "img": "/media/36798698/lrc-logo.png"
+      },
+      { "key": "QTUM", "name": "QTUM", "label": "QTUM (QTUM)", "img": "/media/37746863/qtum.png" },
+      { "key": "ZRX", "name": "0x", "label": "0x (ZRX)", "img": "/media/1383799/zrx.png" },
+      {
+        "key": "KNC",
+        "name": "Kyber Network Crystal v2",
+        "label": "Kyber Network Crystal v2 (KNC)",
+        "img": "/media/40219091/knc.png"
+      },
+      {
+        "key": "LINK",
+        "name": "Chainlink",
+        "label": "Chainlink (LINK)",
+        "img": "/media/37746242/link.png"
+      },
+      { "key": "MTL", "name": "Metal", "label": "Metal (MTL)", "img": "/media/37746820/mtl.png" },
+      { "key": "EOS", "name": "EOS", "label": "EOS (EOS)", "img": "/media/45735374/eos.png" },
+      {
+        "key": "SNT",
+        "name": "Status Network Token",
+        "label": "Status Network Token (SNT)",
+        "img": "/media/37747590/snt.png"
+      },
+      {
+        "key": "ETC",
+        "name": "Ethereum Classic",
+        "label": "Ethereum Classic (ETC)",
+        "img": "/media/37746862/etc.png"
+      },
+      { "key": "ZEC", "name": "ZCash", "label": "ZCash (ZEC)", "img": "/media/37746899/zec.png" },
+      { "key": "DASH", "name": "Dash", "label": "Dash (DASH)", "img": "/media/37746893/dash.png" },
+      {
+        "key": "REQ",
+        "name": "Request Network",
+        "label": "Request Network (REQ)",
+        "img": "/media/39198095/req.png"
+      },
+      {
+        "key": "VIB",
+        "name": "Viberate",
+        "label": "Viberate (VIB)",
+        "img": "/media/43687848/vib.png"
+      },
+      { "key": "TRX", "name": "TRON", "label": "TRON (TRX)", "img": "/media/37746879/trx.png" },
+      {
+        "key": "POWR",
+        "name": "Power Ledger",
+        "label": "Power Ledger (POWR)",
+        "img": "/media/37746985/powr.png"
+      },
+      { "key": "XRP", "name": "XRP", "label": "XRP (XRP)", "img": "/media/38553096/xrp.png" },
+      {
+        "key": "ENJ",
+        "name": "Enjin Coin",
+        "label": "Enjin Coin (ENJ)",
+        "img": "/media/37747010/enj.png"
+      },
+      {
+        "key": "STORJ",
+        "name": "Storj",
+        "label": "Storj (STORJ)",
+        "img": "/media/38553125/storj.png"
+      },
+      { "key": "KMD", "name": "Komodo", "label": "Komodo (KMD)", "img": "/media/37746989/kmd.png" },
+      { "key": "NULS", "name": "Nuls", "label": "Nuls (NULS)", "img": "/media/37747025/nuls.png" },
+      {
+        "key": "BAT",
+        "name": "Basic Attention Token",
+        "label": "Basic Attention Token (BAT)",
+        "img": "/media/37746356/bat.png"
+      },
+      { "key": "LSK", "name": "Lisk", "label": "Lisk (LSK)", "img": "/media/37747050/lsk.png" },
+      {
+        "key": "MANA",
+        "name": "Decentraland",
+        "label": "Decentraland (MANA)",
+        "img": "/media/37746665/mana.png"
+      },
+      {
+        "key": "ADX",
+        "name": "Ambire AdEx",
+        "label": "Ambire AdEx (ADX)",
+        "img": "/media/40420669/adx.png"
+      },
+      {
+        "key": "ADA",
+        "name": "Cardano",
+        "label": "Cardano (ADA)",
+        "img": "/media/37746235/ada.png"
+      },
+      {
+        "key": "XLM",
+        "name": "Stellar",
+        "label": "Stellar (XLM)",
+        "img": "/media/37746346/xlm.png"
+      },
+      {
+        "key": "ICX",
+        "name": "ICON Project",
+        "label": "ICON Project (ICX)",
+        "img": "/media/37747580/icx.png"
+      },
+      { "key": "ELF", "name": "aelf", "label": "aelf (ELF)", "img": "/media/37746930/elf.png" },
+      { "key": "RLC", "name": "iExec", "label": "iExec (RLC)", "img": "/media/37747617/rlc.png" },
+      {
+        "key": "PIVX",
+        "name": "Private Instant Verified Transaction",
+        "label": "Private Instant Verified Transaction (PIVX)",
+        "img": "/media/37459237/pivx.png"
+      },
+      {
+        "key": "STEEM",
+        "name": "Steem",
+        "label": "Steem (STEEM)",
+        "img": "/media/43717507/steem.png"
+      },
+      {
+        "key": "ZIL",
+        "name": "Zilliqa",
+        "label": "Zilliqa (ZIL)",
+        "img": "/media/37746856/zil.png"
+      },
+      {
+        "key": "ONT",
+        "name": "Ontology",
+        "label": "Ontology (ONT)",
+        "img": "/media/36798656/ont.png"
+      },
+      {
+        "key": "WAN",
+        "name": "Wanchain",
+        "label": "Wanchain (WAN)",
+        "img": "/media/9350742/wan.jpg"
+      },
+      {
+        "key": "SYS",
+        "name": "Syscoin",
+        "label": "Syscoin (SYS)",
+        "img": "/media/39456587/sys.png"
+      },
+      {
+        "key": "ZEN",
+        "name": "Horizen",
+        "label": "Horizen (ZEN)",
+        "img": "/media/37747044/zen.png"
+      },
+      {
+        "key": "THETA",
+        "name": "Theta Network",
+        "label": "Theta Network (THETA)",
+        "img": "/media/37746670/theta.png"
+      },
+      {
+        "key": "IOTX",
+        "name": "IoTeX Network",
+        "label": "IoTeX Network (IOTX)",
+        "img": "/media/37746980/iotx.png"
+      },
+      {
+        "key": "DATA",
+        "name": "Streamr",
+        "label": "Streamr (DATA)",
+        "img": "/media/37747082/data.png"
+      },
+      {
+        "key": "ARDR",
+        "name": "Ardor",
+        "label": "Ardor (ARDR)",
+        "img": "/media/37746964/ardr.png"
+      },
+      {
+        "key": "VET",
+        "name": "VeChain",
+        "label": "VeChain (VET)",
+        "img": "/media/12318129/ven.png"
+      },
+      {
+        "key": "RVN",
+        "name": "Ravencoin",
+        "label": "Ravencoin (RVN)",
+        "img": "/media/37746688/rvn.png"
+      },
+      {
+        "key": "ONG",
+        "name": "SoMee.Social",
+        "label": "SoMee.Social (ONG)",
+        "img": "/media/40200181/ong.png"
+      },
+      {
+        "key": "FET",
+        "name": "Artificial Superintelligence Alliance",
+        "label": "Artificial Superintelligence Alliance (FET)",
+        "img": "/media/45576550/asi.png"
+      },
+      {
+        "key": "CELR",
+        "name": "Celer Network",
+        "label": "Celer Network (CELR)",
+        "img": "/media/43717514/celr.png"
+      },
+      {
+        "key": "ATOM",
+        "name": "Cosmos",
+        "label": "Cosmos (ATOM)",
+        "img": "/media/37746867/atom.png"
+      },
+      {
+        "key": "PHB",
+        "name": "Phoenix Global [v2]",
+        "label": "Phoenix Global [v2] (PHB)",
+        "img": "/media/40124914/phbv1.png"
+      },
+      {
+        "key": "TFUEL",
+        "name": "Theta Fuel",
+        "label": "Theta Fuel (TFUEL)",
+        "img": "/media/43717502/tfuel.png"
+      },
+      {
+        "key": "ONE",
+        "name": "Harmony",
+        "label": "Harmony (ONE)",
+        "img": "/media/37746590/one.png"
+      },
+      { "key": "FTM", "name": "Fantom", "label": "Fantom (FTM)", "img": "/media/38553128/ftm.png" },
+      {
+        "key": "ALGO",
+        "name": "Algorand",
+        "label": "Algorand (ALGO)",
+        "img": "/media/38553120/algo.png"
+      },
+      {
+        "key": "DOGE",
+        "name": "Dogecoin",
+        "label": "Dogecoin (DOGE)",
+        "img": "/media/37746339/doge.png"
+      },
+      {
+        "key": "DUSK",
+        "name": "Dusk Network",
+        "label": "Dusk Network (DUSK)",
+        "img": "/media/43717587/dusk.png"
+      },
+      {
+        "key": "ANKR",
+        "name": "Ankr Network",
+        "label": "Ankr Network (ANKR)",
+        "img": "/media/37747591/ankr.png"
+      },
+      { "key": "CHZ", "name": "Chiliz", "label": "Chiliz (CHZ)", "img": "/media/44051312/chz.png" },
+      {
+        "key": "BAND",
+        "name": "Band Protocol",
+        "label": "Band Protocol (BAND)",
+        "img": "/media/43687809/band.png"
+      },
+      { "key": "XTZ", "name": "Tezos", "label": "Tezos (XTZ)", "img": "/media/37747535/xtz.png" },
+      {
+        "key": "HBAR",
+        "name": "Hedera Hashgraph",
+        "label": "Hedera Hashgraph (HBAR)",
+        "img": "/media/38553139/hbar.png"
+      },
+      { "key": "NKN", "name": "NKN", "label": "NKN (NKN)", "img": "/media/37746868/nkn.png" },
+      { "key": "STX", "name": "Stacks", "label": "Stacks (STX)", "img": "/media/37746986/stx.png" },
+      { "key": "KAVA", "name": "Kava", "label": "Kava (KAVA)", "img": "/media/37747651/kava.png" },
+      {
+        "key": "ARPA",
+        "name": "ARPA Chain",
+        "label": "ARPA Chain (ARPA)",
+        "img": "/media/38553312/arpa.png"
+      },
+      {
+        "key": "CTXC",
+        "name": "Cortex",
+        "label": "Cortex (CTXC)",
+        "img": "/media/30002149/ctxc.png"
+      },
+      {
+        "key": "BCH",
+        "name": "Bitcoin Cash",
+        "label": "Bitcoin Cash (BCH)",
+        "img": "/media/37746245/bch.png"
+      },
+      { "key": "VITE", "name": "VITE", "label": "VITE (VITE)", "img": "/media/40484946/vite.png" },
+      {
+        "key": "OGN",
+        "name": "Origin Protocol",
+        "label": "Origin Protocol (OGN)",
+        "img": "/media/37746928/ogn.png"
+      },
+      {
+        "key": "LTO",
+        "name": "LTO Network",
+        "label": "LTO Network (LTO)",
+        "img": "/media/37746972/lto.png"
+      },
+      { "key": "COTI", "name": "COTI", "label": "COTI (COTI)", "img": "/media/37746149/coti.png" },
+      {
+        "key": "STPT",
+        "name": "STP Network",
+        "label": "STP Network (STPT)",
+        "img": "/media/40219056/stpt.png"
+      },
+      { "key": "SOL", "name": "Solana", "label": "Solana (SOL)", "img": "/media/37747734/sol.png" },
+      {
+        "key": "CTSI",
+        "name": "Cartesi",
+        "label": "Cartesi (CTSI)",
+        "img": "/media/36935008/ctsi.png"
+      },
+      { "key": "HIVE", "name": "Hive", "label": "Hive (HIVE)", "img": "/media/37746903/hive.png" },
+      { "key": "CHR", "name": "Chroma", "label": "Chroma (CHR)", "img": "/media/37746691/chr.png" },
+      {
+        "key": "MDT",
+        "name": "Measurable Data Token",
+        "label": "Measurable Data Token (MDT)",
+        "img": "/media/43717665/mdt.png"
+      },
+      {
+        "key": "COMP",
+        "name": "Compound",
+        "label": "Compound (COMP)",
+        "img": "/media/37747538/comp.png"
+      },
+      { "key": "SXP", "name": "SXP", "label": "SXP (SXP)", "img": "/media/37746865/sxp.png" },
+      {
+        "key": "SNX",
+        "name": "Synthetix",
+        "label": "Synthetix (SNX)",
+        "img": "/media/37747673/snx.png"
+      },
+      { "key": "MKR", "name": "Maker", "label": "Maker (MKR)", "img": "/media/45673726/mkr.png" },
+      {
+        "key": "RUNE",
+        "name": "Thorchain",
+        "label": "Thorchain (RUNE)",
+        "img": "/media/38553142/runo.png"
+      },
+      {
+        "key": "FIO",
+        "name": "FIO Protocol",
+        "label": "FIO Protocol (FIO)",
+        "img": "/media/37747725/fio.png"
+      },
+      {
+        "key": "AVA",
+        "name": "Travala",
+        "label": "Travala (AVA)",
+        "img": "/media/37747635/ava.png"
+      },
+      {
+        "key": "YFI",
+        "name": "yearn.finance",
+        "label": "yearn.finance (YFI)",
+        "img": "/media/45673740/yfi.png"
+      },
+      { "key": "JST", "name": "JUST", "label": "JUST (JST)", "img": "/media/37746866/jst.png" },
+      {
+        "key": "CRV",
+        "name": "Curve DAO Token",
+        "label": "Curve DAO Token (CRV)",
+        "img": "/media/37747537/crv.png"
+      },
+      {
+        "key": "SAND",
+        "name": "The Sandbox",
+        "label": "The Sandbox (SAND)",
+        "img": "/media/37746667/sand.png"
+      },
+      {
+        "key": "NMR",
+        "name": "Numeraire",
+        "label": "Numeraire (NMR)",
+        "img": "/media/37746161/nmr.png"
+      },
+      {
+        "key": "DOT",
+        "name": "Polkadot",
+        "label": "Polkadot (DOT)",
+        "img": "/media/39334571/dot.png"
+      },
+      { "key": "IDEX", "name": "IDEX", "label": "IDEX (IDEX)", "img": "/media/40484970/idex.png" },
+      {
+        "key": "PAXG",
+        "name": "PAX Gold",
+        "label": "PAX Gold (PAXG)",
+        "img": "/media/37747633/paxg.png"
+      },
+      { "key": "TRB", "name": "Tellor", "label": "Tellor (TRB)", "img": "/media/37747582/trb.png" },
+      {
+        "key": "WBTC",
+        "name": "Wrapped Bitcoin",
+        "label": "Wrapped Bitcoin (WBTC)",
+        "img": "/media/35309588/wbtc.png"
+      },
+      {
+        "key": "SUSHI",
+        "name": "Sushi",
+        "label": "Sushi (SUSHI)",
+        "img": "/media/37746894/sushi.png"
+      },
+      { "key": "KSM", "name": "Kusama", "label": "Kusama (KSM)", "img": "/media/45576123/ksm.png" },
+      {
+        "key": "EGLD",
+        "name": "eGold",
+        "label": "eGold (EGLD)",
+        "img": "/media/44154180/egld.png"
+      },
+      { "key": "DIA", "name": "DIA", "label": "DIA (DIA)", "img": "/media/37747030/dia.png" },
+      { "key": "UMA", "name": "UMA", "label": "UMA (UMA)", "img": "/media/37072053/uma.png" },
+      {
+        "key": "BEL",
+        "name": "Bella Protocol",
+        "label": "Bella Protocol (BEL)",
+        "img": "/media/37746913/bel.png"
+      },
+      {
+        "key": "UNI",
+        "name": "Uniswap Protocol Token",
+        "label": "Uniswap Protocol Token (UNI)",
+        "img": "/media/37746885/uni.png"
+      },
+      {
+        "key": "OXT",
+        "name": "Orchid Protocol",
+        "label": "Orchid Protocol (OXT)",
+        "img": "/media/37746869/oxt.png"
+      },
+      {
+        "key": "AVAX",
+        "name": "Avalanche",
+        "label": "Avalanche (AVAX)",
+        "img": "/media/43977160/avax.png"
+      },
+      {
+        "key": "FLM",
+        "name": "Flamingo",
+        "label": "Flamingo (FLM)",
+        "img": "/media/38553100/flm.png"
+      },
+      {
+        "key": "SCRT",
+        "name": "Secret",
+        "label": "Secret (SCRT)",
+        "img": "/media/37305742/scrt.png"
+      },
+      { "key": "XVS", "name": "Venus", "label": "Venus (XVS)", "img": "/media/37747613/xvs.png" },
+      {
+        "key": "ALPHA",
+        "name": "Alpha Finance Lab",
+        "label": "Alpha Finance Lab (ALPHA)",
+        "img": "/media/37747634/alpha.png"
+      },
+      {
+        "key": "VIDT",
+        "name": "VIDT Datalink",
+        "label": "VIDT Datalink (VIDT)",
+        "img": "/media/43717531/vidt.png"
+      },
+      { "key": "AAVE", "name": "Aave", "label": "Aave (AAVE)", "img": "/media/37747534/aave.png" },
+      { "key": "NEAR", "name": "Near", "label": "Near (NEAR)", "img": "/media/45576309/near.png" },
+      {
+        "key": "FIL",
+        "name": "FileCoin",
+        "label": "FileCoin (FIL)",
+        "img": "/media/37747014/fil.png"
+      },
+      {
+        "key": "INJ",
+        "name": "Injective",
+        "label": "Injective (INJ)",
+        "img": "/media/43687858/inj.png"
+      },
+      {
+        "key": "AUDIO",
+        "name": "Audius",
+        "label": "Audius (AUDIO)",
+        "img": "/media/37747027/audio.png"
+      },
+      { "key": "CTK", "name": "Shentu", "label": "Shentu (CTK)", "img": "/media/40484985/ctk.png" },
+      {
+        "key": "AXS",
+        "name": "Axie Infinity Shards",
+        "label": "Axie Infinity Shards (AXS)",
+        "img": "/media/43687841/axs.png"
+      },
+      {
+        "key": "STRAX",
+        "name": "Stratis",
+        "label": "Stratis (STRAX)",
+        "img": "/media/37746904/strax.png"
+      },
+      {
+        "key": "ROSE",
+        "name": "Oasis Labs",
+        "label": "Oasis Labs (ROSE)",
+        "img": "/media/37746937/rose.png"
+      },
+      {
+        "key": "SKL",
+        "name": "SKALE Network",
+        "label": "SKALE Network (SKL)",
+        "img": "/media/37746911/skl.png"
+      },
+      {
+        "key": "GLM",
+        "name": "Golem Network Token",
+        "label": "Golem Network Token (GLM)",
+        "img": "/media/43687812/glm.png"
+      },
+      {
+        "key": "GRT",
+        "name": "The Graph",
+        "label": "The Graph (GRT)",
+        "img": "/media/37747239/grt.png"
+      },
+      {
+        "key": "1INCH",
+        "name": "1inch",
+        "label": "1inch (1INCH)",
+        "img": "/media/37747036/1inch.png"
+      },
+      {
+        "key": "OG",
+        "name": "OG Fan Token",
+        "label": "OG Fan Token (OG)",
+        "img": "/media/37747210/og.png"
+      },
+      { "key": "CELO", "name": "Celo", "label": "Celo (CELO)", "img": "/media/37747585/celo.png" },
+      {
+        "key": "RIF",
+        "name": "RIF Token",
+        "label": "RIF Token (RIF)",
+        "img": "/media/35309430/rif.jpg"
+      },
+      { "key": "TRU", "name": "TrueFi", "label": "TrueFi (TRU)", "img": "/media/37747178/tru.png" },
+      {
+        "key": "TWT",
+        "name": "Trust Wallet Token",
+        "label": "Trust Wallet Token (TWT)",
+        "img": "/media/37747700/twt.png"
+      },
+      {
+        "key": "LIT",
+        "name": "Litentry",
+        "label": "Litentry (LIT)",
+        "img": "/media/38553386/lit.png"
+      },
+      {
+        "key": "SFP",
+        "name": "SafePal",
+        "label": "SafePal (SFP)",
+        "img": "/media/43717575/sfp.png"
+      },
+      { "key": "DODO", "name": "DODO", "label": "DODO (DODO)", "img": "/media/37747680/dodo.png" },
+      {
+        "key": "CAKE",
+        "name": "PancakeSwap",
+        "label": "PancakeSwap (CAKE)",
+        "img": "/media/44154219/cake.png"
+      },
+      {
+        "key": "AUCTION",
+        "name": "Bounce",
+        "label": "Bounce (AUCTION)",
+        "img": "/media/39198131/auction-grande.png"
+      },
+      {
+        "key": "PHA",
+        "name": "Phala Network",
+        "label": "Phala Network (PHA)",
+        "img": "/media/37305519/pha.png"
+      },
+      {
+        "key": "BADGER",
+        "name": "Badger DAO",
+        "label": "Badger DAO (BADGER)",
+        "img": "/media/37746462/badger-dao-trans.png"
+      },
+      { "key": "FIS", "name": "Stafi", "label": "Stafi (FIS)", "img": "/media/37747783/fis.png" },
+      { "key": "OM", "name": "MANTRA", "label": "MANTRA (OM)", "img": "/media/43717810/om.png" },
+      {
+        "key": "POND",
+        "name": "Marlin",
+        "label": "Marlin (POND)",
+        "img": "/media/38553407/pond.png"
+      },
+      {
+        "key": "ALICE",
+        "name": "My Neighbor Alice",
+        "label": "My Neighbor Alice (ALICE)",
+        "img": "/media/37746591/alice.png"
+      },
+      {
+        "key": "PERP",
+        "name": "Perpetual Protocol",
+        "label": "Perpetual Protocol (PERP)",
+        "img": "/media/37747268/perp.png"
+      },
+      {
+        "key": "SUPER",
+        "name": "SuperVerse",
+        "label": "SuperVerse (SUPER)",
+        "img": "/media/43977031/super.png"
+      },
+      {
+        "key": "CFX",
+        "name": "Conflux Network",
+        "label": "Conflux Network (CFX)",
+        "img": "/media/37747293/cfx.png"
+      },
+      {
+        "key": "TKO",
+        "name": "Tokocrypto",
+        "label": "Tokocrypto (TKO)",
+        "img": "/media/37746998/tko.png"
+      },
+      {
+        "key": "TLM",
+        "name": "Alien Worlds",
+        "label": "Alien Worlds (TLM)",
+        "img": "/media/38553109/tlm.png"
+      },
+      {
+        "key": "FORTH",
+        "name": "Ampleforth Governance Token",
+        "label": "Ampleforth Governance Token (FORTH)",
+        "img": "/media/43607644/forth.png"
+      },
+      {
+        "key": "ICP",
+        "name": "Internet Computer",
+        "label": "Internet Computer (ICP)",
+        "img": "/media/37747502/icp.png"
+      },
+      { "key": "AR", "name": "Arweave", "label": "Arweave (AR)", "img": "/media/43881351/ar.png" },
+      {
+        "key": "LPT",
+        "name": "Livepeer",
+        "label": "Livepeer (LPT)",
+        "img": "/media/35264132/lpt.png"
+      },
+      {
+        "key": "ATA",
+        "name": "Automata",
+        "label": "Automata (ATA)",
+        "img": "/media/37747739/ata.png"
+      },
+      {
+        "key": "GTC",
+        "name": "Gitcoin",
+        "label": "Gitcoin (GTC)",
+        "img": "/media/37747686/gtc1.png"
+      },
+      {
+        "key": "BAKE",
+        "name": "BakeryToken",
+        "label": "BakeryToken (BAKE)",
+        "img": "/media/37746920/bake.png"
+      },
+      { "key": "MLN", "name": "Enzyme", "label": "Enzyme (MLN)", "img": "/media/39500853/mln.png" },
+      {
+        "key": "CLV",
+        "name": "Clover Finance",
+        "label": "Clover Finance (CLV)",
+        "img": "/media/37748267/clv1.png"
+      },
+      { "key": "QNT", "name": "Quant", "label": "Quant (QNT)", "img": "/media/43687849/qnt.png" },
+      { "key": "FLOW", "name": "Flow", "label": "Flow (FLOW)", "img": "/media/38553368/flow.png" },
+      {
+        "key": "MINA",
+        "name": "Mina Protocol",
+        "label": "Mina Protocol (MINA)",
+        "img": "/media/37747204/mina.png"
+      },
+      {
+        "key": "MBOX",
+        "name": "MOBOX",
+        "label": "MOBOX (MBOX)",
+        "img": "/media/37747034/mbox.png"
+      },
+      {
+        "key": "WAXP",
+        "name": "Worldwide Asset eXchange",
+        "label": "Worldwide Asset eXchange (WAXP)",
+        "img": "/media/37746259/waxp.png"
+      },
+      { "key": "DYDX", "name": "dYdX", "label": "dYdX (DYDX)", "img": "/media/43717493/dydx.png" },
+      { "key": "GALA", "name": "Gala", "label": "Gala (GALA)", "img": "/media/39500762/gala.png" },
+      {
+        "key": "ILV",
+        "name": "Illuvium",
+        "label": "Illuvium (ILV)",
+        "img": "/media/37746810/ilv.png"
+      },
+      {
+        "key": "YGG",
+        "name": "Yield Guild Games",
+        "label": "Yield Guild Games (YGG)",
+        "img": "/media/37748361/ygg.png"
+      },
+      {
+        "key": "FIDA",
+        "name": "Bonfida",
+        "label": "Bonfida (FIDA)",
+        "img": "/media/45734210/fida.png"
+      },
+      {
+        "key": "AGLD",
+        "name": "Adventure Gold",
+        "label": "Adventure Gold (AGLD)",
+        "img": "/media/38553417/agld.png"
+      },
+      {
+        "key": "RARE",
+        "name": "SuperRare",
+        "label": "SuperRare (RARE)",
+        "img": "/media/38554190/rare.png"
+      },
+      {
+        "key": "SSV",
+        "name": "ssv.network",
+        "label": "ssv.network (SSV)",
+        "img": "/media/39501259/ssv.png"
+      },
+      {
+        "key": "BNX",
+        "name": "BinaryX",
+        "label": "BinaryX (BNX)",
+        "img": "/media/39108977/bnx.png"
+      },
+      {
+        "key": "MOVR",
+        "name": "Moonriver",
+        "label": "Moonriver (MOVR)",
+        "img": "/media/38553373/movr.png"
+      },
+      {
+        "key": "ENS",
+        "name": "Ethereum Name Service",
+        "label": "Ethereum Name Service (ENS)",
+        "img": "/media/38554045/ens.png"
+      },
+      { "key": "QI", "name": "BENQI", "label": "BENQI (QI)", "img": "/media/43717694/qi.png" },
+      {
+        "key": "PYR",
+        "name": "Vulcan Forged",
+        "label": "Vulcan Forged (PYR)",
+        "img": "/media/37747135/pyr.png"
+      },
+      {
+        "key": "SANTOS",
+        "name": "Santos FC Fan Token",
+        "label": "Santos FC Fan Token (SANTOS)",
+        "img": "/media/39198159/santos.png"
+      },
+      {
+        "key": "BICO",
+        "name": "Biconomy",
+        "label": "Biconomy (BICO)",
+        "img": "/media/39198135/bico.png"
+      },
+      { "key": "FLUX", "name": "Flux", "label": "Flux (FLUX)", "img": "/media/37747474/flux.png" },
+      {
+        "key": "HIGH",
+        "name": "Highstreet",
+        "label": "Highstreet (HIGH)",
+        "img": "/media/39383057/high.png"
+      },
+      {
+        "key": "PEOPLE",
+        "name": "ConstitutionDAO",
+        "label": "ConstitutionDAO (PEOPLE)",
+        "img": "/media/39198201/people.png"
+      },
+      { "key": "JOE", "name": "JOE", "label": "JOE (JOE)", "img": "/media/38553934/joe.png" },
+      {
+        "key": "ACH",
+        "name": "Alchemy Pay",
+        "label": "Alchemy Pay (ACH)",
+        "img": "/media/43717530/ach.png"
+      },
+      {
+        "key": "IMX",
+        "name": "Immutable X",
+        "label": "Immutable X (IMX)",
+        "img": "/media/38554149/imx.png"
+      },
+      {
+        "key": "GLMR",
+        "name": "Moonbeam",
+        "label": "Moonbeam (GLMR)",
+        "img": "/media/39500747/glmr.png"
+      },
+      {
+        "key": "LOKA",
+        "name": "League of Kingdoms",
+        "label": "League of Kingdoms (LOKA)",
+        "img": "/media/39500866/loka.png"
+      },
+      { "key": "API3", "name": "API3", "label": "API3 (API3)", "img": "/media/37746935/api3.png" },
+      { "key": "ACA", "name": "Acala", "label": "Acala (ACA)", "img": "/media/39500944/aca.png" },
+      {
+        "key": "XNO",
+        "name": "Xeno Token",
+        "label": "Xeno Token (XNO)",
+        "img": "/media/37746672/xno.png"
+      },
+      {
+        "key": "WOO",
+        "name": "WOO Network",
+        "label": "WOO Network (WOO)",
+        "img": "/media/39501499/woo.png"
+      },
+      { "key": "GMT", "name": "STEPN", "label": "STEPN (GMT)", "img": "/media/39838490/gmt.png" },
+      { "key": "KDA", "name": "Kadena", "label": "Kadena (KDA)", "img": "/media/37747959/kda.png" },
+      {
+        "key": "APE",
+        "name": "ApeCoin",
+        "label": "ApeCoin (APE)",
+        "img": "/media/39838302/ape.png"
+      },
+      {
+        "key": "ASTR",
+        "name": "Astar",
+        "label": "Astar (ASTR)",
+        "img": "/media/39500950/astr.png"
+      },
+      { "key": "NEXO", "name": "NEXO", "label": "NEXO (NEXO)", "img": "/media/37746922/nexo.png" },
+      {
+        "key": "LDO",
+        "name": "Lido DAO",
+        "label": "Lido DAO (LDO)",
+        "img": "/media/40485192/ldo.png"
+      },
+      {
+        "key": "OP",
+        "name": "Optimism",
+        "label": "Optimism (OP)",
+        "img": "/media/40219338/op.png"
+      },
+      {
+        "key": "STG",
+        "name": "Stargate Finance",
+        "label": "Stargate Finance (STG)",
+        "img": "/media/39838517/stg.png"
+      },
+      {
+        "key": "POLYX",
+        "name": "Polymesh",
+        "label": "Polymesh (POLYX)",
+        "img": "/media/43717702/polyx.png"
+      },
+      { "key": "APT", "name": "Aptos", "label": "Aptos (APT)", "img": "/media/43881360/apt.png" },
+      {
+        "key": "HFT",
+        "name": "Hashflow",
+        "label": "Hashflow (HFT)",
+        "img": "/media/43881416/hft.png"
+      },
+      {
+        "key": "MAGIC",
+        "name": "Magic",
+        "label": "Magic (MAGIC)",
+        "img": "/media/43881453/magic.png"
+      },
+      {
+        "key": "LQTY",
+        "name": "Liquity",
+        "label": "Liquity (LQTY)",
+        "img": "/media/37746907/lqty.png"
+      },
+      { "key": "ID", "name": "SPACE", "label": "SPACE (ID)", "img": "/media/44082112/id.png" },
+      {
+        "key": "ARB",
+        "name": "Arbitrum",
+        "label": "Arbitrum (ARB)",
+        "img": "/media/44081950/arb.png"
+      },
+      {
+        "key": "EDU",
+        "name": "Open Campus",
+        "label": "Open Campus (EDU)",
+        "img": "/media/44154092/edu.png"
+      },
+      { "key": "SUI", "name": "Sui", "label": "Sui (SUI)", "img": "/media/44082045/sui.png" },
+      {
+        "key": "MAV",
+        "name": "Maverick Protocol",
+        "label": "Maverick Protocol (MAV)",
+        "img": "/media/44131956/mav.png"
+      },
+      {
+        "key": "PENDLE",
+        "name": "Pendle",
+        "label": "Pendle (PENDLE)",
+        "img": "/media/37747410/pendle.png"
+      },
+      {
+        "key": "ARKM",
+        "name": "Arkham",
+        "label": "Arkham (ARKM)",
+        "img": "/media/44145710/arkm.png"
+      },
+      {
+        "key": "WLD",
+        "name": "Worldcoin",
+        "label": "Worldcoin (WLD)",
+        "img": "/media/44145694/wld.png"
+      },
+      { "key": "SEI", "name": "Sei", "label": "Sei (SEI)", "img": "/media/44082123/sei.png" },
+      {
+        "key": "CYBER",
+        "name": "CyberConnect",
+        "label": "CyberConnect (CYBER)",
+        "img": "/media/44154121/cyber.png"
+      },
+      {
+        "key": "TIA",
+        "name": "Celestia",
+        "label": "Celestia (TIA)",
+        "img": "/media/44154182/tia.png"
+      },
+      {
+        "key": "ORDI",
+        "name": "Ordinals ",
+        "label": "Ordinals  (ORDI)",
+        "img": "/media/44154211/ordi.png"
+      },
+      {
+        "key": "VIC",
+        "name": "Viction",
+        "label": "Viction (VIC)",
+        "img": "/media/44213487/vic.png"
+      },
+      { "key": "BLUR", "name": "Blur", "label": "Blur (BLUR)", "img": "/media/44051188/blur.png" },
+      {
+        "key": "VANRY",
+        "name": "Vanar Chain",
+        "label": "Vanar Chain (VANRY)",
+        "img": "/media/44154335/vanry.png"
+      },
+      {
+        "key": "NFP",
+        "name": "NFPrompt",
+        "label": "NFPrompt (NFP)",
+        "img": "/media/44213486/nfp.png"
+      },
+      {
+        "key": "AI",
+        "name": "Sleepless",
+        "label": "Sleepless (AI)",
+        "img": "/media/44221380/ai.png"
+      },
+      { "key": "XAI", "name": "Xai", "label": "Xai (XAI)", "img": "/media/44213469/xai.png" },
+      {
+        "key": "MANTA",
+        "name": "Manta Network",
+        "label": "Manta Network (MANTA)",
+        "img": "/media/44213520/manta.png"
+      },
+      {
+        "key": "ALT",
+        "name": "Altlayer",
+        "label": "Altlayer (ALT)",
+        "img": "/media/44221839/alt.png"
+      },
+      {
+        "key": "PYTH",
+        "name": "Pyth Network",
+        "label": "Pyth Network (PYTH)",
+        "img": "/media/44154245/pyth.png"
+      },
+      {
+        "key": "RONIN",
+        "name": "Ronin",
+        "label": "Ronin (RONIN)",
+        "img": "/media/39838418/ron.png"
+      },
+      {
+        "key": "PIXEL",
+        "name": "Pixels",
+        "label": "Pixels (PIXEL)",
+        "img": "/media/44222941/pixel.png"
+      },
+      {
+        "key": "STRK",
+        "name": "Starknet",
+        "label": "Starknet (STRK)",
+        "img": "/media/44222403/strk.png"
+      },
+      {
+        "key": "PORTAL",
+        "name": "Portal",
+        "label": "Portal (PORTAL)",
+        "img": "/media/44223162/portal.png"
+      },
+      { "key": "AXL", "name": "Axelar", "label": "Axelar (AXL)", "img": "/media/43717605/axl.png" },
+      {
+        "key": "WIF",
+        "name": "dogwifhat",
+        "label": "dogwifhat (WIF)",
+        "img": "/media/44154324/wif.png"
+      },
+      { "key": "AEVO", "name": "Aevo", "label": "Aevo (AEVO)", "img": "/media/44223534/aevo.png" },
+      {
+        "key": "ETHFI",
+        "name": "Ether.fi",
+        "label": "Ether.fi (ETHFI)",
+        "img": "/media/44224177/ethfi.png"
+      },
+      { "key": "ENA", "name": "Ethena", "label": "Ethena (ENA)", "img": "/media/44224398/ena.png" },
+      { "key": "W", "name": "Wormhole", "label": "Wormhole (W)", "img": "/media/44224534/w.png" },
+      {
+        "key": "TNSR",
+        "name": "Tensor",
+        "label": "Tensor (TNSR)",
+        "img": "/media/44224533/tnsr.png"
+      },
+      { "key": "SAGA", "name": "Saga", "label": "Saga (SAGA)", "img": "/media/44224895/saga.png" },
+      {
+        "key": "TAO",
+        "name": "Bittensor",
+        "label": "Bittensor (TAO)",
+        "img": "/media/44154225/tao.png"
+      },
+      {
+        "key": "OMNI",
+        "name": "Omni Network",
+        "label": "Omni Network (OMNI)",
+        "img": "/media/44224711/omninet.png"
+      },
+      { "key": "REZ", "name": "Renzo", "label": "Renzo (REZ)", "img": "/media/44613223/rez.png" },
+      {
+        "key": "BB",
+        "name": "BounceBit",
+        "label": "BounceBit (BB)",
+        "img": "/media/44614156/bb.png"
+      },
+      { "key": "IO", "name": "io.net", "label": "io.net (IO)", "img": "/media/44614319/io.png" },
+      { "key": "ZK", "name": "zkSync", "label": "zkSync (ZK)", "img": "/media/44614325/zk.png" },
+      {
+        "key": "ZRO",
+        "name": "LayerZero",
+        "label": "LayerZero (ZRO)",
+        "img": "/media/44614459/zro.png"
+      },
+      {
+        "key": "BANANA",
+        "name": "Banana Gun",
+        "label": "Banana Gun (BANANA)",
+        "img": "/media/44221367/banana.png"
+      },
+      {
+        "key": "RENDER",
+        "name": "Render Network",
+        "label": "Render Network (RENDER)",
+        "img": "/media/39500858/rndr.png"
+      },
+      {
+        "key": "TON",
+        "name": "Toncoin",
+        "label": "Toncoin (TON)",
+        "img": "/media/43957906/toncoin.png"
+      },
+      {
+        "key": "SLF",
+        "name": "Self Chain",
+        "label": "Self Chain (SLF)",
+        "img": "/media/45734306/slf.png"
+      },
+      {
+        "key": "POL",
+        "name": "Polygon Ecosystem Token",
+        "label": "Polygon Ecosystem Token (POL)",
+        "img": "/media/44154196/pol.png"
+      },
+      {
+        "key": "EIGEN",
+        "name": "EigenLayer",
+        "label": "EigenLayer (EIGEN)",
+        "img": "/media/45673827/eigen.png"
+      },
+      {
+        "key": "PNUT",
+        "name": "Peanut the Squirrel",
+        "label": "Peanut the Squirrel (PNUT)",
+        "img": "/media/45734769/pnut.png"
+      },
+      {
+        "key": "MOVE",
+        "name": "Movement",
+        "label": "Movement (MOVE)",
+        "img": "/media/45735328/move.png"
+      },
+      {
+        "key": "ME",
+        "name": "Magic Eden",
+        "label": "Magic Eden (ME)",
+        "img": "/media/45735292/me.png"
+      },
+      {
+        "key": "USUAL",
+        "name": "Usual",
+        "label": "Usual (USUAL)",
+        "img": "/media/45735152/usual.png"
+      }
+    ]
+  },
+  "ETH": {
+    "name": "Ethereum",
+    "pairs": [
+      { "key": "QTUM", "name": "QTUM", "label": "QTUM (QTUM)", "img": "/media/37746863/qtum.png" },
+      { "key": "EOS", "name": "EOS", "label": "EOS (EOS)", "img": "/media/45735374/eos.png" },
+      {
+        "key": "SNT",
+        "name": "Status Network Token",
+        "label": "Status Network Token (SNT)",
+        "img": "/media/37747590/snt.png"
+      },
+      {
+        "key": "BNB",
+        "name": "Binance Coin",
+        "label": "Binance Coin (BNB)",
+        "img": "/media/40485170/bnb.png"
+      },
+      {
+        "key": "LRC",
+        "name": "Loopring",
+        "label": "Loopring (LRC)",
+        "img": "/media/36798698/lrc-logo.png"
+      },
+      {
+        "key": "LINK",
+        "name": "Chainlink",
+        "label": "Chainlink (LINK)",
+        "img": "/media/37746242/link.png"
+      },
+      { "key": "XVG", "name": "Verge", "label": "Verge (XVG)", "img": "/media/37747677/xvg.png" },
+      {
+        "key": "ETC",
+        "name": "Ethereum Classic",
+        "label": "Ethereum Classic (ETC)",
+        "img": "/media/37746862/etc.png"
+      },
+      { "key": "ZEC", "name": "ZCash", "label": "ZCash (ZEC)", "img": "/media/37746899/zec.png" },
+      { "key": "DASH", "name": "Dash", "label": "Dash (DASH)", "img": "/media/37746893/dash.png" },
+      { "key": "TRX", "name": "TRON", "label": "TRON (TRX)", "img": "/media/37746879/trx.png" },
+      {
+        "key": "POWR",
+        "name": "Power Ledger",
+        "label": "Power Ledger (POWR)",
+        "img": "/media/37746985/powr.png"
+      },
+      { "key": "XRP", "name": "XRP", "label": "XRP (XRP)", "img": "/media/38553096/xrp.png" },
+      {
+        "key": "MANA",
+        "name": "Decentraland",
+        "label": "Decentraland (MANA)",
+        "img": "/media/37746665/mana.png"
+      },
+      {
+        "key": "ADX",
+        "name": "Ambire AdEx",
+        "label": "Ambire AdEx (ADX)",
+        "img": "/media/40420669/adx.png"
+      },
+      {
+        "key": "ADA",
+        "name": "Cardano",
+        "label": "Cardano (ADA)",
+        "img": "/media/37746235/ada.png"
+      },
+      {
+        "key": "XLM",
+        "name": "Stellar",
+        "label": "Stellar (XLM)",
+        "img": "/media/37746346/xlm.png"
+      },
+      {
+        "key": "LTC",
+        "name": "Litecoin",
+        "label": "Litecoin (LTC)",
+        "img": "/media/37746243/ltc.png"
+      },
+      { "key": "ELF", "name": "aelf", "label": "aelf (ELF)", "img": "/media/37746930/elf.png" },
+      { "key": "RLC", "name": "iExec", "label": "iExec (RLC)", "img": "/media/37747617/rlc.png" },
+      {
+        "key": "STEEM",
+        "name": "Steem",
+        "label": "Steem (STEEM)",
+        "img": "/media/43717507/steem.png"
+      },
+      {
+        "key": "ZIL",
+        "name": "Zilliqa",
+        "label": "Zilliqa (ZIL)",
+        "img": "/media/37746856/zil.png"
+      },
+      {
+        "key": "IOTX",
+        "name": "IoTeX Network",
+        "label": "IoTeX Network (IOTX)",
+        "img": "/media/37746980/iotx.png"
+      },
+      { "key": "SC", "name": "Siacoin", "label": "Siacoin (SC)", "img": "/media/38553126/sc.png" },
+      { "key": "DENT", "name": "Dent", "label": "Dent (DENT)", "img": "/media/37746692/dent.png" },
+      { "key": "HOT", "name": "Holo", "label": "Holo (HOT)", "img": "/media/37746864/hot.png" },
+      {
+        "key": "VET",
+        "name": "VeChain",
+        "label": "VeChain (VET)",
+        "img": "/media/12318129/ven.png"
+      },
+      {
+        "key": "WBTC",
+        "name": "Wrapped Bitcoin",
+        "label": "Wrapped Bitcoin (WBTC)",
+        "img": "/media/35309588/wbtc.png"
+      },
+      { "key": "AAVE", "name": "Aave", "label": "Aave (AAVE)", "img": "/media/37747534/aave.png" },
+      {
+        "key": "SLP",
+        "name": "Smooth Love Potion",
+        "label": "Smooth Love Potion (SLP)",
+        "img": "/media/43717522/slp.png"
+      },
+      {
+        "key": "GRT",
+        "name": "The Graph",
+        "label": "The Graph (GRT)",
+        "img": "/media/37747239/grt.png"
+      },
+      {
+        "key": "AXS",
+        "name": "Axie Infinity Shards",
+        "label": "Axie Infinity Shards (AXS)",
+        "img": "/media/43687841/axs.png"
+      },
+      { "key": "FTM", "name": "Fantom", "label": "Fantom (FTM)", "img": "/media/38553128/ftm.png" },
+      { "key": "SOL", "name": "Solana", "label": "Solana (SOL)", "img": "/media/37747734/sol.png" },
+      {
+        "key": "SSV",
+        "name": "ssv.network",
+        "label": "ssv.network (SSV)",
+        "img": "/media/39501259/ssv.png"
+      },
+      {
+        "key": "DOT",
+        "name": "Polkadot",
+        "label": "Polkadot (DOT)",
+        "img": "/media/39334571/dot.png"
+      },
+      {
+        "key": "AVAX",
+        "name": "Avalanche",
+        "label": "Avalanche (AVAX)",
+        "img": "/media/43977160/avax.png"
+      },
+      { "key": "GALA", "name": "Gala", "label": "Gala (GALA)", "img": "/media/39500762/gala.png" },
+      {
+        "key": "ATOM",
+        "name": "Cosmos",
+        "label": "Cosmos (ATOM)",
+        "img": "/media/37746867/atom.png"
+      },
+      {
+        "key": "EGLD",
+        "name": "eGold",
+        "label": "eGold (EGLD)",
+        "img": "/media/44154180/egld.png"
+      },
+      {
+        "key": "ICP",
+        "name": "Internet Computer",
+        "label": "Internet Computer (ICP)",
+        "img": "/media/37747502/icp.png"
+      },
+      { "key": "NEAR", "name": "Near", "label": "Near (NEAR)", "img": "/media/45576309/near.png" },
+      {
+        "key": "ROSE",
+        "name": "Oasis Labs",
+        "label": "Oasis Labs (ROSE)",
+        "img": "/media/37746937/rose.png"
+      },
+      {
+        "key": "UNI",
+        "name": "Uniswap Protocol Token",
+        "label": "Uniswap Protocol Token (UNI)",
+        "img": "/media/37746885/uni.png"
+      },
+      {
+        "key": "RUNE",
+        "name": "Thorchain",
+        "label": "Thorchain (RUNE)",
+        "img": "/media/38553142/runo.png"
+      },
+      {
+        "key": "OP",
+        "name": "Optimism",
+        "label": "Optimism (OP)",
+        "img": "/media/40219338/op.png"
+      },
+      {
+        "key": "FIL",
+        "name": "FileCoin",
+        "label": "FileCoin (FIL)",
+        "img": "/media/37747014/fil.png"
+      },
+      { "key": "APT", "name": "Aptos", "label": "Aptos (APT)", "img": "/media/43881360/apt.png" },
+      {
+        "key": "WBETH",
+        "name": "Wrapped Beacon ETH",
+        "label": "Wrapped Beacon ETH (WBETH)",
+        "img": "/media/44154234/wbeth.png"
+      },
+      {
+        "key": "ARB",
+        "name": "Arbitrum",
+        "label": "Arbitrum (ARB)",
+        "img": "/media/44081950/arb.png"
+      },
+      {
+        "key": "CYBER",
+        "name": "CyberConnect",
+        "label": "CyberConnect (CYBER)",
+        "img": "/media/44154121/cyber.png"
+      },
+      {
+        "key": "INJ",
+        "name": "Injective",
+        "label": "Injective (INJ)",
+        "img": "/media/43687858/inj.png"
+      },
+      {
+        "key": "POL",
+        "name": "Polygon Ecosystem Token",
+        "label": "Polygon Ecosystem Token (POL)",
+        "img": "/media/44154196/pol.png"
+      }
+    ]
+  }
+}
